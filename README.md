@@ -1,5 +1,5 @@
 This repository contains the encoding circuits, worked examples and MATLAB source code that accompany the paper
-**"Fault-Tolerant Encoding of Entanglement-Assisted Quasi-Cyclic  QLDPC codes over Qudits"**. by authors A. K. Sharma, P. Kumar and S. S. Garani, Affliiation: Indian Institute of Science, Bengaluru: 560012, India.
+**"Fault-Tolerant Encoding of Entanglement-Assisted Quasi-Cyclic  QLDPC codes over Qudits"**. by authors **A. K. Sharma, P. Kumar and S. S. Garani**, Affliiation: **Indian Institute of Science**, Bengaluru: 560012, India.
 
 The code constructs, verifies and draws the encoding circuits of **Fault-Tolerant Encoding of Entanglement-Assisted Quasi-Cyclic  QLDPC codes over Qudits** $\mathbb{F}_p$ in four ways:
 
